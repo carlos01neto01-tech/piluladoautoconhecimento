@@ -1,0 +1,56 @@
+{
+  "notes": "Assets separados a partir das imagens fornecidas, sem geração de imagem. Os retratos de oclusão reutilizam os pixels das fotos atuais com máscaras de transparência alinhadas ao mesmo canvas.",
+  "sources": {
+    "hero-desktop.webp": "SESSAO 1  .png",
+    "hero-mobile.webp": "SESSAO 01 MOBILE.png",
+    "daya-desktop.webp": "SESSAO 1  .png + máscara de oclusão alinhada",
+    "daya-mobile.webp": "SESSAO 01 MOBILE.png + máscara de oclusão alinhada",
+    "titulo-pil.webp": "PILULA.png, x=0 y=0 w=956 h=724",
+    "titulo-ula.webp": "PILULA.png, x=956 y=0 w=1216 h=724"
+  },
+  "title": {
+    "sourceWidth": 2172,
+    "sourceHeight": 724,
+    "splitX": 956,
+    "leftFraction": 0.44014732965009207,
+    "rightFraction": 0.5598526703499079
+  },
+  "files": {
+    "daya-desktop.webp": {
+      "width": 1672,
+      "height": 941,
+      "bytes": 466518,
+      "alpha": true
+    },
+    "daya-mobile.webp": {
+      "width": 941,
+      "height": 1672,
+      "bytes": 688686,
+      "alpha": true
+    },
+    "hero-desktop.webp": {
+      "width": 1672,
+      "height": 941,
+      "bytes": 403764,
+      "alpha": false
+    },
+    "hero-mobile.webp": {
+      "width": 941,
+      "height": 1672,
+      "bytes": 225236,
+      "alpha": false
+    },
+    "titulo-pil.webp": {
+      "width": 956,
+      "height": 724,
+      "bytes": 175944,
+      "alpha": true
+    },
+    "titulo-ula.webp": {
+      "width": 1216,
+      "height": 724,
+      "bytes": 184044,
+      "alpha": true
+    }
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#370611">
+  <meta name="description" content="Pílula do Autoconhecimento. Pequenas doses de reflexão para entender suas emoções e fazer escolhas com mais consciência.">
+  <title>Pílula do Autoconhecimento | Daya</title>
+  <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/hero-desktop.webp" as="image" media="(min-width: 768px)">
+  <link rel="preload" href="assets/images/hero-mobile.webp" as="image" media="(max-width: 767px)">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    document.documentElement.classList.add('is-loading');
+    window.heroSafetyTimer = setTimeout(function () {
+      document.documentElement.classList.remove('is-loading');
+    }, 5000);
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="course-title">
+      <h1 id="course-title" class="sr-only">Pílula do Autoconhecimento</h1>
+      <div class="scene">
+        <picture class="scene__photo">
+          <source media="(max-width: 767px)" srcset="assets/images/hero-mobile.webp" width="941" height="1672">
+          <img src="assets/images/hero-desktop.webp" width="1672" height="941" fetchpriority="high" alt="Daya em um consultório iluminado pela luz natural da janela.">
+        </picture>
+
+        <div class="masthead" aria-hidden="true">
+          <div class="masthead__part masthead__part--pil reveal">
+            <img src="assets/images/titulo-pil.webp" width="956" height="724" alt="">
+          </div>
+          <div class="masthead__part masthead__part--ula reveal">
+            <img src="assets/images/titulo-ula.webp" width="1216" height="724" alt="">
+          </div>
+        </div>
+
+        <picture class="scene__portrait" aria-hidden="true">
+          <source media="(max-width: 767px)" srcset="assets/images/daya-mobile.webp" width="941" height="1672">
+          <img src="assets/images/daya-desktop.webp" width="1672" height="941" alt="" decoding="async">
+        </picture>
+        <div class="scene__shade" aria-hidden="true"></div>
+
+        <div class="copy">
+          <p class="copy__title reveal" aria-hidden="true">DO AUTOCONHECIMENTO</p>
+          <p class="copy__description reveal">
+            <span>Pequenas doses de reflexão para entender suas</span>
+            <span>emoções e fazer escolhas com mais consciência.</span>
+          </p>
+          <div class="copy__action reveal">
+            <a class="cta" id="course-cta" role="link" tabindex="0" aria-disabled="true">
+              <span class="cta__label">Quero me conhecer melhor</span>
+              <svg class="cta__arrow" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M5 16h22M19 8l8 8-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
